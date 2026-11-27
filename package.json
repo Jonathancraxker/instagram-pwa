@@ -1,0 +1,19 @@
+{
+  "name": "instagram",
+  "version": "1.0.0",
+  "description": "App sencilla parecida a Instagram",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server -c-1" 
+  },
+  "keywords": [
+    "pwa",
+    "progressive"
+  ],
+  "author": "IDGS",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
